@@ -1,0 +1,1021 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		045A487831D18D624E0C2FD4 /* DreamJournalIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F87E0D4A251CDD0367EC323 /* DreamJournalIntents.swift */; };
+		09C8FDDC848C581A10EAFA91 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBF8AD039F22F80ED7DAE4A /* NetworkMonitor.swift */; };
+		0DF00FCCB4E47FCEF261BE61 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86A446C64418AB85D561AC41 /* AppEnvironment.swift */; };
+		0E53E19E243B0406B37F69A7 /* DreamAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A04DBA686966AFC83168B0B /* DreamAnalysis.swift */; };
+		11901F18CBE871D18E1B7AD8 /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB4E4291576C1012F8CCBD7 /* AIService.swift */; };
+		1624AC6A81BE2DCE9D5A0281 /* GradientBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1CB4B1563744F3BF11A06D5 /* GradientBackground.swift */; };
+		16B5118AAD013FB5ED1EC38A /* DreamCharacterRef.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B27DA95CC9E70F52BEDABCC /* DreamCharacterRef.swift */; };
+		1BF4D3C9E1FB2F6AB7846DB5 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92076E34052239D8D1283C39 /* NetworkClient.swift */; };
+		1ECFD6E02D3B6DDD06D02CBF /* SpeechServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7926BCBFC39F61D67F4B878 /* SpeechServiceTests.swift */; };
+		27402187CB2BE288A44C8FE4 /* DreamUniverseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBFFBB92A8111FE8511762FB /* DreamUniverseViewModel.swift */; };
+		276D3FEB94344ED1808F0D19 /* RecordingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FF7580F51F44742545D49A /* RecordingViewModel.swift */; };
+		2A5F48ED959594A8F1C2B6B1 /* UniverseInsightPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C14691188F4DF79D9270201 /* UniverseInsightPrompt.swift */; };
+		3BD7641F21753BC621A06D12 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29C0E24410414F278B637D28 /* SettingsView.swift */; };
+		4F9C78104D0C0DDA0B94C6EB /* SpeechRecognizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794A710416FA12EF672B4195 /* SpeechRecognizerService.swift */; };
+		53BB45B2631FE473536DE713 /* DreamTimelineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32D41A2F98D7AE3DE9BAAFA /* DreamTimelineViewModel.swift */; };
+		53E160A7FC884E782A89D18F /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 0BBD2E040B2EAE05DBFC52A8 /* Localizable.strings */; };
+		566AAC979F8841F6A40D370F /* DreamDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE76BE7D6E71FD1A80B3A2C /* DreamDetailView.swift */; };
+		58639FCC44230F2CE2B28974 /* DreamRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26EDAF75DE04C091A53BB12F /* DreamRepository.swift */; };
+		58D5A611C77389F334D7EE04 /* DreamTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C6F928F75CB5496D0B909D /* DreamTimelineView.swift */; };
+		5C3FE83F1F332BD066C1081B /* ShimmerModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2EF59D128FF9AD86B7C958 /* ShimmerModifier.swift */; };
+		5DE3B4067622F2965AA9C6A0 /* DreamDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFD97EF8C9B44C8BAA68B789 /* DreamDetailViewModel.swift */; };
+		68018B0B7F878113990A64C4 /* GlassMorphismView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE76FB7DD005D3C0CF2D95FA /* GlassMorphismView.swift */; };
+		6CB8FDFAF631B8DBE3B63B77 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CCCD1BF18F4076B9B82EDA0 /* Date+Extensions.swift */; };
+		6E30094BF7D23FDAE49457AE /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D66CD061735CAC9DF04BB6B /* KeychainManager.swift */; };
+		7945009BEDCF0477034D9F74 /* AIServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56690051442463083E9354FB /* AIServiceTests.swift */; };
+		7B6E8EE28AC32F439804768D /* EmotionTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = E757C3D7FE6FBE01C073D269 /* EmotionTag.swift */; };
+		7DA32C796E78AAAD346C08EB /* DreamAnalysisPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D1C664A391840D1B1517625 /* DreamAnalysisPrompt.swift */; };
+		51A9F125C2DD49F397BD766B /* DreamCleanupPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436882236EA14F03ACE23460 /* DreamCleanupPrompt.swift */; };
+		80200C2B16B9E9282AA7ADED /* ImageGenerationServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F5611D6F590370BB5E9CCC /* ImageGenerationServiceProtocol.swift */; };
+		82F5F41832FEFAF47B862B4E /* ErrorBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C828008D96CB3D4429DC70FA /* ErrorBanner.swift */; };
+		8ADC340DC08FF425E656565A /* Array+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5059926E543A10D780A6C189 /* Array+Extensions.swift */; };
+		968B77FCF77E41EDA1637BD7 /* ImagePromptGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE4D8FD299517CC3EF602C30 /* ImagePromptGenerator.swift */; };
+		973F35CA84C30B92E44D84C1 /* DreamJournalAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1643AAA6B77C68395A9E31 /* DreamJournalAIApp.swift */; };
+		998BC0EEA867D936BFC1F314 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DBABEAB6B0D403916ECB0EB /* RecordingView.swift */; };
+		9FA95F89BF214C94C76979CB /* RetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8715256D540DE39B7FD92731 /* RetryPolicy.swift */; };
+		A00886B3578020994AB9DBA0 /* AnthropicService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A698F676CDE74A9F4DB61230 /* AnthropicService.swift */; };
+		A29BB1428F0CC5F06B940E13 /* iCloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFC5398EFC4BAA72F3B3EE0 /* iCloudSyncService.swift */; };
+		A7D4C88E754BBBC95C39F48B /* UniverseRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2D4652D8B7EE8C07F2495E /* UniverseRepository.swift */; };
+		AD52AF85DF8188363AD0BA0C /* ErrorHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3E60A5F56BDAEC4A1451C7 /* ErrorHandler.swift */; };
+		AD5D23A9045CE866D3D129DD /* DreamCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B59DC14D84B87ACA978C297 /* DreamCard.swift */; };
+		AF6831B87F32B879522D452F /* GlassModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A170D0001EE8B5609833F2FB /* GlassModifier.swift */; };
+		B4E97B442866696D5CEB331C /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24646926469EAFEEE7AD41CF /* APIError.swift */; };
+		BA62635E602664CE3E82EA6F /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87FE9407726AB3C493B72FE3 /* String+Extensions.swift */; };
+		CD0A9B7B86CF84395413AE6A /* DreamRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B828C5BFCF5CD00FC8AEE11F /* DreamRepositoryProtocol.swift */; };
+		D1A0C2C5B813DB14BFF71622 /* DreamJournalAIUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B1A4427FB26937920CE1CA /* DreamJournalAIUITests.swift */; };
+		D3FB9C88D69E41630EEC07BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D33773F22D850AB9682E5AE2 /* Assets.xcassets */; };
+		D552B97985FA6132C10224AB /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E786BC5C4E366C6E343EA1B /* SpeechService.swift */; };
+		D6B265653889A79F6D646160 /* DreamPolishPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F9A7C59FF12AB155527820C /* DreamPolishPrompt.swift */; };
+		D75E36F29EE7B731626583C3 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F9937FD8E1A0E3D73824ED /* SettingsViewModel.swift */; };
+		D97583BB6BC17C796A2EA977 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD67450EA6CF81628D65331 /* Color+Theme.swift */; };
+		DAB2239D73510BEBC262B61D /* LocalCacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4CF623687714D11845E71E /* LocalCacheManager.swift */; };
+		DBD2D78D64895676F75E00B9 /* OpenAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8194799840D104B6EDB7B640 /* OpenAIService.swift */; };
+		DE2CA58A46A913412508398F /* DreamUniverseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8D39A263FDF19974D1DA6A3 /* DreamUniverseView.swift */; };
+		DEDA3E397B94868AFE05D756 /* DreamLocationRef.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCDF57A5A38317DD9847F3FB /* DreamLocationRef.swift */; };
+		E05D8B8F5DFC6041314353F7 /* DreamRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65E161B0137A9394CB9942B /* DreamRepositoryTests.swift */; };
+		E33F7E73508FEBFC457D43A8 /* LoadingIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E6EA40FB0EDD51287BA0336 /* LoadingIndicator.swift */; };
+		E3741FBBA2FA72EC80E4D2C1 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E184106083E1C6216A9A1E0 /* EmptyStateView.swift */; };
+		E6416A3243A213E3BFBB744B /* ModelContainer+Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF036D43A1955F0AC917255 /* ModelContainer+Setup.swift */; };
+		E91C89FCFC0B0AB2572B8155 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC2420B3C7E6D45E0A9ECB8 /* HapticManager.swift */; };
+		F4AC439DB48D45F4AE64D26F /* SearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 388FB46F8AD762CA68CD8412 /* SearchBar.swift */; };
+		F6341A088AF8019BC21A3E39 /* RecordingViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 919D3D15AA0A7FD292E3AEE9 /* RecordingViewModelTests.swift */; };
+		F99A61D1950E53D860C4FADB /* AIServiceFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 446BBC2A29DF715C8CCD9F1A /* AIServiceFactory.swift */; };
+		FAC8ABF7D5567C6AB2E4BE94 /* Dream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573BC1B904C70F6898F0DE5A /* Dream.swift */; };
+		FDC7AC081C5E2D748511BD47 /* ImageGenerationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 884D02C6761FCC9D1D569EE5 /* ImageGenerationService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0DC33384D0CC1FFC65CFCE11 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48447A5E0E4633F24E05E5C9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F0750FBE72265DC51FD99AC;
+			remoteInfo = DreamJournalAI;
+		};
+		E92F5CB306118B0AAC48BB57 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48447A5E0E4633F24E05E5C9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F0750FBE72265DC51FD99AC;
+			remoteInfo = DreamJournalAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03F9937FD8E1A0E3D73824ED /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		0B27DA95CC9E70F52BEDABCC /* DreamCharacterRef.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamCharacterRef.swift; sourceTree = "<group>"; };
+		0BBD2E040B2EAE05DBFC52A8 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		0D1C664A391840D1B1517625 /* DreamAnalysisPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamAnalysisPrompt.swift; sourceTree = "<group>"; };
+		436882236EA14F03ACE23460 /* DreamCleanupPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamCleanupPrompt.swift; sourceTree = "<group>"; };
+		0DBABEAB6B0D403916ECB0EB /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		0F87E0D4A251CDD0367EC323 /* DreamJournalIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamJournalIntents.swift; sourceTree = "<group>"; };
+		1840CD82B2C4F6997C29E4DA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1BBFADD3554E2D1465D7E958 /* DreamJournalAITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DreamJournalAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		24646926469EAFEEE7AD41CF /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		25F5611D6F590370BB5E9CCC /* ImageGenerationServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageGenerationServiceProtocol.swift; sourceTree = "<group>"; };
+		26EDAF75DE04C091A53BB12F /* DreamRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamRepository.swift; sourceTree = "<group>"; };
+		29C0E24410414F278B637D28 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2CCCD1BF18F4076B9B82EDA0 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		2CFC5398EFC4BAA72F3B3EE0 /* iCloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iCloudSyncService.swift; sourceTree = "<group>"; };
+		2E786BC5C4E366C6E343EA1B /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		388FB46F8AD762CA68CD8412 /* SearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBar.swift; sourceTree = "<group>"; };
+		41C6F928F75CB5496D0B909D /* DreamTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamTimelineView.swift; sourceTree = "<group>"; };
+		446BBC2A29DF715C8CCD9F1A /* AIServiceFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIServiceFactory.swift; sourceTree = "<group>"; };
+		4E7B1CA0F73A8451CCE88465 /* DreamJournalAIUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DreamJournalAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5059926E543A10D780A6C189 /* Array+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+Extensions.swift"; sourceTree = "<group>"; };
+		55C0A269926A4753C9E4C470 /* DreamJournalAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DreamJournalAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		56690051442463083E9354FB /* AIServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIServiceTests.swift; sourceTree = "<group>"; };
+		573BC1B904C70F6898F0DE5A /* Dream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dream.swift; sourceTree = "<group>"; };
+		5A04DBA686966AFC83168B0B /* DreamAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamAnalysis.swift; sourceTree = "<group>"; };
+		5D66CD061735CAC9DF04BB6B /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		794A710416FA12EF672B4195 /* SpeechRecognizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognizerService.swift; sourceTree = "<group>"; };
+		7B59DC14D84B87ACA978C297 /* DreamCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamCard.swift; sourceTree = "<group>"; };
+		7C14691188F4DF79D9270201 /* UniverseInsightPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniverseInsightPrompt.swift; sourceTree = "<group>"; };
+		7CB4E4291576C1012F8CCBD7 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		7E184106083E1C6216A9A1E0 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		7E6EA40FB0EDD51287BA0336 /* LoadingIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingIndicator.swift; sourceTree = "<group>"; };
+		8194799840D104B6EDB7B640 /* OpenAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIService.swift; sourceTree = "<group>"; };
+		81B1A4427FB26937920CE1CA /* DreamJournalAIUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamJournalAIUITests.swift; sourceTree = "<group>"; };
+		86A446C64418AB85D561AC41 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		8715256D540DE39B7FD92731 /* RetryPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetryPolicy.swift; sourceTree = "<group>"; };
+		87FE9407726AB3C493B72FE3 /* String+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extensions.swift"; sourceTree = "<group>"; };
+		884D02C6761FCC9D1D569EE5 /* ImageGenerationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageGenerationService.swift; sourceTree = "<group>"; };
+		8F9A7C59FF12AB155527820C /* DreamPolishPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamPolishPrompt.swift; sourceTree = "<group>"; };
+		919D3D15AA0A7FD292E3AEE9 /* RecordingViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingViewModelTests.swift; sourceTree = "<group>"; };
+		92076E34052239D8D1283C39 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		9A2D4652D8B7EE8C07F2495E /* UniverseRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniverseRepository.swift; sourceTree = "<group>"; };
+		9BD67450EA6CF81628D65331 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		A170D0001EE8B5609833F2FB /* GlassModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassModifier.swift; sourceTree = "<group>"; };
+		A4FF7580F51F44742545D49A /* RecordingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingViewModel.swift; sourceTree = "<group>"; };
+		A65E161B0137A9394CB9942B /* DreamRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamRepositoryTests.swift; sourceTree = "<group>"; };
+		A698F676CDE74A9F4DB61230 /* AnthropicService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnthropicService.swift; sourceTree = "<group>"; };
+		AA2EF59D128FF9AD86B7C958 /* ShimmerModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShimmerModifier.swift; sourceTree = "<group>"; };
+		ABBF8AD039F22F80ED7DAE4A /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		B828C5BFCF5CD00FC8AEE11F /* DreamRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamRepositoryProtocol.swift; sourceTree = "<group>"; };
+		BC3E60A5F56BDAEC4A1451C7 /* ErrorHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorHandler.swift; sourceTree = "<group>"; };
+		C7926BCBFC39F61D67F4B878 /* SpeechServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechServiceTests.swift; sourceTree = "<group>"; };
+		C828008D96CB3D4429DC70FA /* ErrorBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorBanner.swift; sourceTree = "<group>"; };
+		C8D39A263FDF19974D1DA6A3 /* DreamUniverseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamUniverseView.swift; sourceTree = "<group>"; };
+		CA1643AAA6B77C68395A9E31 /* DreamJournalAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamJournalAIApp.swift; sourceTree = "<group>"; };
+		CBFFBB92A8111FE8511762FB /* DreamUniverseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamUniverseViewModel.swift; sourceTree = "<group>"; };
+		CE4D8FD299517CC3EF602C30 /* ImagePromptGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePromptGenerator.swift; sourceTree = "<group>"; };
+		D32D41A2F98D7AE3DE9BAAFA /* DreamTimelineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamTimelineViewModel.swift; sourceTree = "<group>"; };
+		D33773F22D850AB9682E5AE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DAE76BE7D6E71FD1A80B3A2C /* DreamDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamDetailView.swift; sourceTree = "<group>"; };
+		DCDF57A5A38317DD9847F3FB /* DreamLocationRef.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamLocationRef.swift; sourceTree = "<group>"; };
+		DE76FB7DD005D3C0CF2D95FA /* GlassMorphismView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassMorphismView.swift; sourceTree = "<group>"; };
+		DEF036D43A1955F0AC917255 /* ModelContainer+Setup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ModelContainer+Setup.swift"; sourceTree = "<group>"; };
+		E757C3D7FE6FBE01C073D269 /* EmotionTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionTag.swift; sourceTree = "<group>"; };
+		F1CB4B1563744F3BF11A06D5 /* GradientBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientBackground.swift; sourceTree = "<group>"; };
+		FBC2420B3C7E6D45E0A9ECB8 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		FE4CF623687714D11845E71E /* LocalCacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCacheManager.swift; sourceTree = "<group>"; };
+		FFD97EF8C9B44C8BAA68B789 /* DreamDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamDetailViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00FF1D2B5A06EF357BA02737 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				5A04DBA686966AFC83168B0B /* DreamAnalysis.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		0609CF2DF3FC0988AC113D96 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				00FF1D2B5A06EF357BA02737 /* Entities */,
+				EB3114FCA7036B27CED28B3E /* Protocols */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		0C013D8F43952AFEE0E850E6 /* DreamJournalAI */ = {
+			isa = PBXGroup;
+			children = (
+				8BD356D307739854FF02072E /* App */,
+				B5FC2C79A304FD9994BAC202 /* AppIntents */,
+				2B3A99FD58C1D92D3A81544A /* Core */,
+				F5A36E707AB71E9F83ED880D /* Data */,
+				0609CF2DF3FC0988AC113D96 /* Domain */,
+				1DA1C1F29084797927CC4482 /* Presentation */,
+				AE2A7A47A73D7FD688F76628 /* Resources */,
+				A65CCC568D7D691F99941336 /* Services */,
+			);
+			path = DreamJournalAI;
+			sourceTree = "<group>";
+		};
+		1372DAC484198488E47D20F9 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				C19433333A88756D5D3CD98D /* Components */,
+				B8775EEBE418083B797EB344 /* Modifiers */,
+				4A4BA7E969FC1BF7FBB0520C /* Styles */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		1DA1C1F29084797927CC4482 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				1372DAC484198488E47D20F9 /* Common */,
+				A52ADEE35FCFD23CE9AE240E /* Detail */,
+				CB9E32519759E82BAE06F051 /* Recording */,
+				FABBDB7C59EA5675006782CF /* Settings */,
+				26CF47E291D46AB322D91B91 /* Timeline */,
+				F4CB03572CDD71F871FAF726 /* Universe */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		1DF59F1E164603C29686443D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				573BC1B904C70F6898F0DE5A /* Dream.swift */,
+				0B27DA95CC9E70F52BEDABCC /* DreamCharacterRef.swift */,
+				DCDF57A5A38317DD9847F3FB /* DreamLocationRef.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		26CF47E291D46AB322D91B91 /* Timeline */ = {
+			isa = PBXGroup;
+			children = (
+				41C6F928F75CB5496D0B909D /* DreamTimelineView.swift */,
+				D32D41A2F98D7AE3DE9BAAFA /* DreamTimelineViewModel.swift */,
+			);
+			path = Timeline;
+			sourceTree = "<group>";
+		};
+		29AD750C927856C4D8267423 = {
+			isa = PBXGroup;
+			children = (
+				0C013D8F43952AFEE0E850E6 /* DreamJournalAI */,
+				BF48FE0AC8BDFA9D446AC862 /* DreamJournalAITests */,
+				E38F1AC8537247D9D13BA654 /* DreamJournalAIUITests */,
+				65A44E80346F104434D6C947 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2B3A99FD58C1D92D3A81544A /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3585B068E0AF59C59DE5EE0F /* Extensions */,
+				D1B7CA20DF8F1DA1309602F8 /* Network */,
+				3A733AC988B4886AA766F102 /* Storage */,
+				48B960602EA7A6E583DFFE56 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2FAA8D209702D8E5F46F5404 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				919D3D15AA0A7FD292E3AEE9 /* RecordingViewModelTests.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3585B068E0AF59C59DE5EE0F /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				5059926E543A10D780A6C189 /* Array+Extensions.swift */,
+				9BD67450EA6CF81628D65331 /* Color+Theme.swift */,
+				2CCCD1BF18F4076B9B82EDA0 /* Date+Extensions.swift */,
+				87FE9407726AB3C493B72FE3 /* String+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		363B1E47807F522C0237A65A /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				A65E161B0137A9394CB9942B /* DreamRepositoryTests.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		378D0555463C7B9FA93F0EE7 /* Prompts */ = {
+			isa = PBXGroup;
+			children = (
+				0D1C664A391840D1B1517625 /* DreamAnalysisPrompt.swift */,
+				436882236EA14F03ACE23460 /* DreamCleanupPrompt.swift */,
+				8F9A7C59FF12AB155527820C /* DreamPolishPrompt.swift */,
+				CE4D8FD299517CC3EF602C30 /* ImagePromptGenerator.swift */,
+				7C14691188F4DF79D9270201 /* UniverseInsightPrompt.swift */,
+			);
+			path = Prompts;
+			sourceTree = "<group>";
+		};
+		3A733AC988B4886AA766F102 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				5D66CD061735CAC9DF04BB6B /* KeychainManager.swift */,
+				FE4CF623687714D11845E71E /* LocalCacheManager.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		48B960602EA7A6E583DFFE56 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				BC3E60A5F56BDAEC4A1451C7 /* ErrorHandler.swift */,
+				FBC2420B3C7E6D45E0A9ECB8 /* HapticManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		4A4BA7E969FC1BF7FBB0520C /* Styles */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Styles;
+			sourceTree = "<group>";
+		};
+		55F9D35DC4730C6A0732BAA3 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				26EDAF75DE04C091A53BB12F /* DreamRepository.swift */,
+				9A2D4652D8B7EE8C07F2495E /* UniverseRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		594C77F2001217210B582156 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				56690051442463083E9354FB /* AIServiceTests.swift */,
+				C7926BCBFC39F61D67F4B878 /* SpeechServiceTests.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		65A44E80346F104434D6C947 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				55C0A269926A4753C9E4C470 /* DreamJournalAI.app */,
+				1BBFADD3554E2D1465D7E958 /* DreamJournalAITests.xctest */,
+				4E7B1CA0F73A8451CCE88465 /* DreamJournalAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8BD356D307739854FF02072E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				86A446C64418AB85D561AC41 /* AppEnvironment.swift */,
+				CA1643AAA6B77C68395A9E31 /* DreamJournalAIApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A52ADEE35FCFD23CE9AE240E /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				DAE76BE7D6E71FD1A80B3A2C /* DreamDetailView.swift */,
+				FFD97EF8C9B44C8BAA68B789 /* DreamDetailViewModel.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		A65CCC568D7D691F99941336 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DE7DCD59C1C7A9BB3CBDA50C /* AI */,
+				FF3BE1C0B4BDD5AD642674F2 /* Image */,
+				FF5EE4257A914D73B65949E7 /* Speech */,
+				F02E3AC8ABD72DA4E04AFC66 /* Sync */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AE2A7A47A73D7FD688F76628 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D33773F22D850AB9682E5AE2 /* Assets.xcassets */,
+				1840CD82B2C4F6997C29E4DA /* Info.plist */,
+				0BBD2E040B2EAE05DBFC52A8 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B5FC2C79A304FD9994BAC202 /* AppIntents */ = {
+			isa = PBXGroup;
+			children = (
+				0F87E0D4A251CDD0367EC323 /* DreamJournalIntents.swift */,
+			);
+			path = AppIntents;
+			sourceTree = "<group>";
+		};
+		B8775EEBE418083B797EB344 /* Modifiers */ = {
+			isa = PBXGroup;
+			children = (
+				A170D0001EE8B5609833F2FB /* GlassModifier.swift */,
+				AA2EF59D128FF9AD86B7C958 /* ShimmerModifier.swift */,
+			);
+			path = Modifiers;
+			sourceTree = "<group>";
+		};
+		BF48FE0AC8BDFA9D446AC862 /* DreamJournalAITests */ = {
+			isa = PBXGroup;
+			children = (
+				363B1E47807F522C0237A65A /* Data */,
+				594C77F2001217210B582156 /* Services */,
+				2FAA8D209702D8E5F46F5404 /* ViewModels */,
+			);
+			path = DreamJournalAITests;
+			sourceTree = "<group>";
+		};
+		C19433333A88756D5D3CD98D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7B59DC14D84B87ACA978C297 /* DreamCard.swift */,
+				E757C3D7FE6FBE01C073D269 /* EmotionTag.swift */,
+				7E184106083E1C6216A9A1E0 /* EmptyStateView.swift */,
+				C828008D96CB3D4429DC70FA /* ErrorBanner.swift */,
+				DE76FB7DD005D3C0CF2D95FA /* GlassMorphismView.swift */,
+				F1CB4B1563744F3BF11A06D5 /* GradientBackground.swift */,
+				7E6EA40FB0EDD51287BA0336 /* LoadingIndicator.swift */,
+				388FB46F8AD762CA68CD8412 /* SearchBar.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C9FE19C14F4E8097E0214491 /* SwiftData */ = {
+			isa = PBXGroup;
+			children = (
+				DEF036D43A1955F0AC917255 /* ModelContainer+Setup.swift */,
+			);
+			path = SwiftData;
+			sourceTree = "<group>";
+		};
+		CB9E32519759E82BAE06F051 /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				0DBABEAB6B0D403916ECB0EB /* RecordingView.swift */,
+				A4FF7580F51F44742545D49A /* RecordingViewModel.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		D1B7CA20DF8F1DA1309602F8 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				24646926469EAFEEE7AD41CF /* APIError.swift */,
+				92076E34052239D8D1283C39 /* NetworkClient.swift */,
+				ABBF8AD039F22F80ED7DAE4A /* NetworkMonitor.swift */,
+				8715256D540DE39B7FD92731 /* RetryPolicy.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		DE7DCD59C1C7A9BB3CBDA50C /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				446BBC2A29DF715C8CCD9F1A /* AIServiceFactory.swift */,
+				A698F676CDE74A9F4DB61230 /* AnthropicService.swift */,
+				8194799840D104B6EDB7B640 /* OpenAIService.swift */,
+				378D0555463C7B9FA93F0EE7 /* Prompts */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		E38F1AC8537247D9D13BA654 /* DreamJournalAIUITests */ = {
+			isa = PBXGroup;
+			children = (
+				81B1A4427FB26937920CE1CA /* DreamJournalAIUITests.swift */,
+			);
+			path = DreamJournalAIUITests;
+			sourceTree = "<group>";
+		};
+		EB3114FCA7036B27CED28B3E /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				7CB4E4291576C1012F8CCBD7 /* AIService.swift */,
+				B828C5BFCF5CD00FC8AEE11F /* DreamRepositoryProtocol.swift */,
+				25F5611D6F590370BB5E9CCC /* ImageGenerationServiceProtocol.swift */,
+				2E786BC5C4E366C6E343EA1B /* SpeechService.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		F02E3AC8ABD72DA4E04AFC66 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				2CFC5398EFC4BAA72F3B3EE0 /* iCloudSyncService.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		F4CB03572CDD71F871FAF726 /* Universe */ = {
+			isa = PBXGroup;
+			children = (
+				C8D39A263FDF19974D1DA6A3 /* DreamUniverseView.swift */,
+				CBFFBB92A8111FE8511762FB /* DreamUniverseViewModel.swift */,
+			);
+			path = Universe;
+			sourceTree = "<group>";
+		};
+		F5A36E707AB71E9F83ED880D /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				1DF59F1E164603C29686443D /* Models */,
+				55F9D35DC4730C6A0732BAA3 /* Repository */,
+				C9FE19C14F4E8097E0214491 /* SwiftData */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		FABBDB7C59EA5675006782CF /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				29C0E24410414F278B637D28 /* SettingsView.swift */,
+				03F9937FD8E1A0E3D73824ED /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		FF3BE1C0B4BDD5AD642674F2 /* Image */ = {
+			isa = PBXGroup;
+			children = (
+				884D02C6761FCC9D1D569EE5 /* ImageGenerationService.swift */,
+			);
+			path = Image;
+			sourceTree = "<group>";
+		};
+		FF5EE4257A914D73B65949E7 /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				794A710416FA12EF672B4195 /* SpeechRecognizerService.swift */,
+			);
+			path = Speech;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6F9CB6EE51BD761A07CEE873 /* DreamJournalAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8F338126279029FD47BF539 /* Build configuration list for PBXNativeTarget "DreamJournalAIUITests" */;
+			buildPhases = (
+				E644F4ADE518EA81893B772E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4BB3A5CEFBF301BBC630550F /* PBXTargetDependency */,
+			);
+			name = DreamJournalAIUITests;
+			packageProductDependencies = (
+			);
+			productName = DreamJournalAIUITests;
+			productReference = 4E7B1CA0F73A8451CCE88465 /* DreamJournalAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		9F0750FBE72265DC51FD99AC /* DreamJournalAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1E1B03F3239016D9D87D126 /* Build configuration list for PBXNativeTarget "DreamJournalAI" */;
+			buildPhases = (
+				D0C154804A53A74A7E9E76F5 /* Sources */,
+				A253A365243AF56981878653 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DreamJournalAI;
+			packageProductDependencies = (
+			);
+			productName = DreamJournalAI;
+			productReference = 55C0A269926A4753C9E4C470 /* DreamJournalAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BAAB3CEBDE872C18B4FF4D6D /* DreamJournalAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D21F96FC7B745B6354794ACF /* Build configuration list for PBXNativeTarget "DreamJournalAITests" */;
+			buildPhases = (
+				BA4CB548EE61889E633046B7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A432E952A72C7E458822BBDB /* PBXTargetDependency */,
+			);
+			name = DreamJournalAITests;
+			packageProductDependencies = (
+			);
+			productName = DreamJournalAITests;
+			productReference = 1BBFADD3554E2D1465D7E958 /* DreamJournalAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		48447A5E0E4633F24E05E5C9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6F9CB6EE51BD761A07CEE873 = {
+						TestTargetID = 9F0750FBE72265DC51FD99AC;
+					};
+					9F0750FBE72265DC51FD99AC = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 853EF3DE7143AE146888F494 /* Build configuration list for PBXProject "DreamJournalAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29AD750C927856C4D8267423;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 65A44E80346F104434D6C947 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9F0750FBE72265DC51FD99AC /* DreamJournalAI */,
+				BAAB3CEBDE872C18B4FF4D6D /* DreamJournalAITests */,
+				6F9CB6EE51BD761A07CEE873 /* DreamJournalAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A253A365243AF56981878653 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3FB9C88D69E41630EEC07BB /* Assets.xcassets in Resources */,
+				53E160A7FC884E782A89D18F /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BA4CB548EE61889E633046B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7945009BEDCF0477034D9F74 /* AIServiceTests.swift in Sources */,
+				E05D8B8F5DFC6041314353F7 /* DreamRepositoryTests.swift in Sources */,
+				F6341A088AF8019BC21A3E39 /* RecordingViewModelTests.swift in Sources */,
+				1ECFD6E02D3B6DDD06D02CBF /* SpeechServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0C154804A53A74A7E9E76F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				11901F18CBE871D18E1B7AD8 /* AIService.swift in Sources */,
+				F99A61D1950E53D860C4FADB /* AIServiceFactory.swift in Sources */,
+				B4E97B442866696D5CEB331C /* APIError.swift in Sources */,
+				A00886B3578020994AB9DBA0 /* AnthropicService.swift in Sources */,
+				0DF00FCCB4E47FCEF261BE61 /* AppEnvironment.swift in Sources */,
+				8ADC340DC08FF425E656565A /* Array+Extensions.swift in Sources */,
+				D97583BB6BC17C796A2EA977 /* Color+Theme.swift in Sources */,
+				6CB8FDFAF631B8DBE3B63B77 /* Date+Extensions.swift in Sources */,
+				FAC8ABF7D5567C6AB2E4BE94 /* Dream.swift in Sources */,
+				0E53E19E243B0406B37F69A7 /* DreamAnalysis.swift in Sources */,
+				7DA32C796E78AAAD346C08EB /* DreamAnalysisPrompt.swift in Sources */,
+				AD5D23A9045CE866D3D129DD /* DreamCard.swift in Sources */,
+				16B5118AAD013FB5ED1EC38A /* DreamCharacterRef.swift in Sources */,
+				51A9F125C2DD49F397BD766B /* DreamCleanupPrompt.swift in Sources */,
+				566AAC979F8841F6A40D370F /* DreamDetailView.swift in Sources */,
+				5DE3B4067622F2965AA9C6A0 /* DreamDetailViewModel.swift in Sources */,
+				973F35CA84C30B92E44D84C1 /* DreamJournalAIApp.swift in Sources */,
+				045A487831D18D624E0C2FD4 /* DreamJournalIntents.swift in Sources */,
+				DEDA3E397B94868AFE05D756 /* DreamLocationRef.swift in Sources */,
+				D6B265653889A79F6D646160 /* DreamPolishPrompt.swift in Sources */,
+				58639FCC44230F2CE2B28974 /* DreamRepository.swift in Sources */,
+				CD0A9B7B86CF84395413AE6A /* DreamRepositoryProtocol.swift in Sources */,
+				58D5A611C77389F334D7EE04 /* DreamTimelineView.swift in Sources */,
+				53BB45B2631FE473536DE713 /* DreamTimelineViewModel.swift in Sources */,
+				DE2CA58A46A913412508398F /* DreamUniverseView.swift in Sources */,
+				27402187CB2BE288A44C8FE4 /* DreamUniverseViewModel.swift in Sources */,
+				7B6E8EE28AC32F439804768D /* EmotionTag.swift in Sources */,
+				E3741FBBA2FA72EC80E4D2C1 /* EmptyStateView.swift in Sources */,
+				82F5F41832FEFAF47B862B4E /* ErrorBanner.swift in Sources */,
+				AD52AF85DF8188363AD0BA0C /* ErrorHandler.swift in Sources */,
+				AF6831B87F32B879522D452F /* GlassModifier.swift in Sources */,
+				68018B0B7F878113990A64C4 /* GlassMorphismView.swift in Sources */,
+				1624AC6A81BE2DCE9D5A0281 /* GradientBackground.swift in Sources */,
+				E91C89FCFC0B0AB2572B8155 /* HapticManager.swift in Sources */,
+				FDC7AC081C5E2D748511BD47 /* ImageGenerationService.swift in Sources */,
+				80200C2B16B9E9282AA7ADED /* ImageGenerationServiceProtocol.swift in Sources */,
+				968B77FCF77E41EDA1637BD7 /* ImagePromptGenerator.swift in Sources */,
+				6E30094BF7D23FDAE49457AE /* KeychainManager.swift in Sources */,
+				E33F7E73508FEBFC457D43A8 /* LoadingIndicator.swift in Sources */,
+				DAB2239D73510BEBC262B61D /* LocalCacheManager.swift in Sources */,
+				E6416A3243A213E3BFBB744B /* ModelContainer+Setup.swift in Sources */,
+				1BF4D3C9E1FB2F6AB7846DB5 /* NetworkClient.swift in Sources */,
+				09C8FDDC848C581A10EAFA91 /* NetworkMonitor.swift in Sources */,
+				DBD2D78D64895676F75E00B9 /* OpenAIService.swift in Sources */,
+				998BC0EEA867D936BFC1F314 /* RecordingView.swift in Sources */,
+				276D3FEB94344ED1808F0D19 /* RecordingViewModel.swift in Sources */,
+				9FA95F89BF214C94C76979CB /* RetryPolicy.swift in Sources */,
+				F4AC439DB48D45F4AE64D26F /* SearchBar.swift in Sources */,
+				3BD7641F21753BC621A06D12 /* SettingsView.swift in Sources */,
+				D75E36F29EE7B731626583C3 /* SettingsViewModel.swift in Sources */,
+				5C3FE83F1F332BD066C1081B /* ShimmerModifier.swift in Sources */,
+				4F9C78104D0C0DDA0B94C6EB /* SpeechRecognizerService.swift in Sources */,
+				D552B97985FA6132C10224AB /* SpeechService.swift in Sources */,
+				BA62635E602664CE3E82EA6F /* String+Extensions.swift in Sources */,
+				2A5F48ED959594A8F1C2B6B1 /* UniverseInsightPrompt.swift in Sources */,
+				A7D4C88E754BBBC95C39F48B /* UniverseRepository.swift in Sources */,
+				A29BB1428F0CC5F06B940E13 /* iCloudSyncService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E644F4ADE518EA81893B772E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1A0C2C5B813DB14BFF71622 /* DreamJournalAIUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4BB3A5CEFBF301BBC630550F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F0750FBE72265DC51FD99AC /* DreamJournalAI */;
+			targetProxy = E92F5CB306118B0AAC48BB57 /* PBXContainerItemProxy */;
+		};
+		A432E952A72C7E458822BBDB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F0750FBE72265DC51FD99AC /* DreamJournalAI */;
+			targetProxy = 0DC33384D0CC1FFC65CFCE11 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3A99F7AFEFB0EB78BF0F9A3F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3E52550CBAB8B4CB09A9041D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lin.dreamjournal.ai.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DreamJournalAI;
+			};
+			name = Release;
+		};
+		531DB1C8282C7BFE516CAF1D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lin.dreamjournal.ai.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DreamJournalAI;
+			};
+			name = Debug;
+		};
+		72B8F4400BCBA05A34727C22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = AA46YXKH86;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = DreamJournalAI/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lin.dreamjournal.ai;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C34FD97E76CC0E26319C5484 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = AA46YXKH86;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = DreamJournalAI/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lin.dreamjournal.ai;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E9B2CA2C58C597369875B91E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lin.dreamjournal.ai.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DreamJournalAI.app/DreamJournalAI";
+			};
+			name = Release;
+		};
+		ED852DCF214B47D326E42989 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lin.dreamjournal.ai.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DreamJournalAI.app/DreamJournalAI";
+			};
+			name = Debug;
+		};
+		F1DC038A1D6030BB984D6D53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		853EF3DE7143AE146888F494 /* Build configuration list for PBXProject "DreamJournalAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1DC038A1D6030BB984D6D53 /* Debug */,
+				3A99F7AFEFB0EB78BF0F9A3F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B8F338126279029FD47BF539 /* Build configuration list for PBXNativeTarget "DreamJournalAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				531DB1C8282C7BFE516CAF1D /* Debug */,
+				3E52550CBAB8B4CB09A9041D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D21F96FC7B745B6354794ACF /* Build configuration list for PBXNativeTarget "DreamJournalAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED852DCF214B47D326E42989 /* Debug */,
+				E9B2CA2C58C597369875B91E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1E1B03F3239016D9D87D126 /* Build configuration list for PBXNativeTarget "DreamJournalAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72B8F4400BCBA05A34727C22 /* Debug */,
+				C34FD97E76CC0E26319C5484 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 48447A5E0E4633F24E05E5C9 /* Project object */;
+}

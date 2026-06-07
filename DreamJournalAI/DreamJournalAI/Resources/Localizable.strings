@@ -1,0 +1,150 @@
+/* Tab Bar */
+"tab.dreams" = "Dreams";
+"tab.universe" = "Universe";
+"tab.settings" = "Settings";
+
+/* Navigation */
+"nav.dreamJournal" = "Dream Journal";
+"nav.dreamUniverse" = "Dream Universe";
+"nav.settings" = "Settings";
+"nav.cancel" = "Cancel";
+"nav.done" = "Done";
+"nav.save" = "Save";
+
+/* Recording */
+"record.ready" = "Ready to Record";
+"record.readySubtitle" = "Describe your dream in as much detail\nas you can remember";
+"record.startRecording" = "Start Recording";
+"record.pause" = "Pause";
+"record.resume" = "Resume";
+"record.stop" = "Stop & Analyze";
+"record.finish" = "Finish";
+"record.recordingPaused" = "Recording Paused";
+"record.anotherDream" = "Record Another Dream";
+"record.microphoneAccess" = "Microphone Access Needed";
+"record.microphoneSubtitle" = "Dream Journal needs access to your microphone\nto record your dreams.";
+"record.grantPermission" = "Grant Permission";
+"record.openSettings" = "Open Settings";
+
+/* Processing */
+"processing.transcribing" = "Transcribing your dream...";
+"processing.analyzing" = "Analyzing dream elements...";
+"processing.polishing" = "Crafting your story...";
+"processing.generatingPrompts" = "Creating image prompts...";
+"processing.generatingImage" = "Generating artwork...";
+"processing.saving" = "Saving to journal...";
+"processing.complete" = "Complete!";
+"processing.mayTakeMoment" = "This may take a moment";
+"processing.initializing" = "Initializing...";
+"processing.loading" = "Loading...";
+
+/* Timeline */
+"timeline.empty" = "No Dreams Yet";
+"timeline.emptySubtitle" = "Record your first dream to begin\nyour dream journal journey";
+"timeline.search" = "Search dreams...";
+"timeline.noResults" = "No Results";
+"timeline.noResultsSubtitle" = "Try a different search term";
+"timeline.total" = "Total";
+"timeline.thisWeek" = "This Week";
+"timeline.favorites" = "Favorites";
+
+/* Filters */
+"filter.all" = "All Dreams";
+"filter.favorites" = "Favorites";
+"filter.nightmares" = "Nightmares";
+"filter.lucid" = "Lucid Dreams";
+"filter.recurring" = "Recurring";
+"filter.withImages" = "With Images";
+"filter.lastWeek" = "Past Week";
+"filter.lastMonth" = "Past Month";
+
+/* Sort */
+"sort.newest" = "Newest First";
+"sort.oldest" = "Oldest First";
+"sort.title" = "By Title";
+"sort.favorite" = "Favorites First";
+
+/* Detail */
+"detail.story" = "Story";
+"detail.analysis" = "Analysis";
+"detail.illustration" = "Art";
+"detail.characters" = "Characters";
+"detail.locations" = "Locations";
+"detail.objects" = "Objects";
+"detail.themes" = "Themes";
+"detail.emotions" = "Emotions";
+"detail.summary" = "Summary";
+"detail.originalTranscript" = "Original Transcript";
+"detail.polishedStory" = "Polished Story";
+"detail.promptPreview" = "Prompt Preview:";
+"detail.generate" = "Generate Illustration";
+"detail.regenerate" = "Regenerate";
+"detail.save" = "Save";
+"detail.share" = "Share";
+"detail.noImagePrompt" = "No image prompt available";
+"detail.noImagePromptSubtitle" = "Image prompts are generated during dream analysis";
+"detail.notYetGenerated" = "Dream illustration not yet generated";
+
+/* Delete */
+"delete.title" = "Delete Dream";
+"delete.message" = "This action cannot be undone. The dream and all its data will be permanently deleted.";
+"delete.cancel" = "Cancel";
+"delete.confirm" = "Delete";
+
+/* Universe */
+"universe.totalDreams" = "Total Dreams";
+"universe.avgLength" = "Avg. Length";
+"universe.connections" = "Connections";
+"universe.recurringCharacters" = "Recurring Characters";
+"universe.recurringLocations" = "Recurring Locations";
+"universe.emotionTrends" = "Emotion Trends";
+"universe.dreamFrequency" = "Dream Frequency";
+"universe.characterConnections" = "Character Connections";
+"universe.aiInsight" = "AI Insight";
+"universe.generateInsight" = "Generate Dream Insights";
+"universe.insightSubtitle" = "AI will analyze patterns across your dreams\nto reveal hidden connections and meanings";
+"universe.analyze" = "Analyze My Dreams";
+
+/* Time Range */
+"time.week" = "Week";
+"time.month" = "Month";
+"time.year" = "Year";
+"time.all" = "All Time";
+
+/* Settings */
+"settings.aiProvider" = "AI Provider";
+"settings.aiProviderFooter" = "Select your preferred AI service for dream analysis";
+"settings.apiKey" = "API Key";
+"settings.apiKeyFooter" = "Your API key is stored securely in the Keychain and never leaves your device.";
+"settings.saveKey" = "Save API Key";
+"settings.networkStatus" = "Network Status";
+"settings.connected" = "Connected";
+"settings.offline" = "Offline";
+"settings.dataManagement" = "Data Management";
+"settings.clearCache" = "Clear Image Cache";
+"settings.about" = "About";
+"settings.version" = "Version";
+"settings.platform" = "Platform";
+"settings.dataStorage" = "Data Storage";
+"settings.onDevice" = "On-device (SwiftData)";
+"settings.aboutFooter" = "Dream Journal AI transforms your dreams into a beautiful, searchable journal with AI-powered analysis and illustrations.";
+"settings.keySaved" = "API Key Saved";
+"settings.keySavedMessage" = "Your API key has been securely saved.";
+
+/* Dream Types */
+"dream.nightmare" = "Nightmare";
+"dream.adventure" = "Adventure";
+"dream.surreal" = "Surreal";
+"dream.romantic" = "Romantic";
+"dream.mystery" = "Mystery";
+"dream.recurring" = "Recurring";
+"dream.lucid" = "Lucid";
+"dream.other" = "Other";
+
+/* Errors */
+"error.network" = "Connection Error";
+"error.aiService" = "AI Service Error";
+"error.speech" = "Speech Error";
+"error.image" = "Image Error";
+"error.storage" = "Storage Error";
+"error.retry" = "Retry";

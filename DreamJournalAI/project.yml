@@ -1,0 +1,76 @@
+name: DreamJournalAI
+options:
+  bundleIdPrefix: com.lin.dreamjournal
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+  findCarthageFrameworks: false
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+targets:
+  DreamJournalAI:
+    type: application
+    platform: iOS
+    sources:
+      - path: DreamJournalAI
+        type: group
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lin.dreamjournal.ai
+        INFOPLIST_FILE: DreamJournalAI/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: YES
+        DEVELOPMENT_TEAM: ""
+
+  DreamJournalAITests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: DreamJournalAITests
+        type: group
+    dependencies:
+      - target: DreamJournalAI
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lin.dreamjournal.ai.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  DreamJournalAIUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: DreamJournalAIUITests
+        type: group
+    dependencies:
+      - target: DreamJournalAI
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lin.dreamjournal.ai.uitests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  DreamJournalAI:
+    build:
+      targets:
+        DreamJournalAI: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - DreamJournalAITests
+        - DreamJournalAIUITests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
